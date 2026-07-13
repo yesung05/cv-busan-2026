@@ -1,10 +1,65 @@
-# Python-generated files
+# ── Python ────────────────────────────────────────
 __pycache__/
 *.py[oc]
+*.pyd
+*.pyo
+
+# ── Build / Distribution ──────────────────────────
 build/
 dist/
 wheels/
-*.egg-info
+*.egg-info/
+.eggs/
 
-# Virtual environments
-.venv
+# ── Virtual environments ──────────────────────────
+.venv/
+.venv-*/
+venv/
+env/
+
+# ── uv ───────────────────────────────────────────
+# uv.lock는 재현성을 위해 커밋 유지 (삭제하지 않음)
+
+# ── Data & Models ─────────────────────────────────
+data/models/
+data/images/
+# Whisper 자동 다운로드 캐시
+~/.cache/whisper/
+~/.cache/huggingface/
+
+# ── Output / Generated files ──────────────────────
+output/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+
+# ── Jupyter Notebook ──────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── IDE & Editor ─────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Environment variables ─────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Logs ──────────────────────────────────────────
+*.log
+logs/
